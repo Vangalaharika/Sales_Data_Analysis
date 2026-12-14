@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Product,Category,Region,Quantity,Unit_Price,Unit_Cost,Customer,Payment_Mode
+ORD0001,2025-05-21,Mobile,Electronics,South,1,20000,14000,Sneha,Cash
+ORD0002,2025-02-14,Mobile,Electronics,West,9,20000,14000,Rahul,UPI
+ORD0003,2025-04-30,Mobile,Electronics,North,4,20000,14000,Sneha,Debit Card
+ORD0004,2025-10-29,Keyboard,Accessories,East,8,1500,700,Rahul,Cash
+ORD0005,2025-05-23,Table,Furniture,South,6,8000,5500,Sneha,Credit Card
+ORD0006,2025-07-14,Mobile,Electronics,North,2,20000,14000,Ananya,Credit Card
+ORD0007,2025-01-23,Bag,Accessories,West,5,1800,900,Priya,Debit Card
+ORD0008,2025-05-31,Mobile,Electronics,East,9,20000,14000,Sneha,UPI
+ORD0009,2025-05-29,Laptop,Electronics,North,4,55000,42000,Sneha,UPI
+ORD0010,2025-08-21,Table,Furniture,East,5,8000,5500,Arjun,Credit Card
+ORD0011,2025-12-10,Chair,Furniture,East,4,5000,3200,Priya,Cash
+ORD0012,2025-03-25,Pen,Stationery,West,4,20,8,Ravi,Credit Card
+ORD0013,2025-12-17,Pen,Stationery,East,4,20,8,Rahul,Cash
+ORD0014,2025-07-25,Laptop,Electronics,East,6,55000,42000,Priya,Cash
+ORD0015,2025-04-19,Bag,Accessories,West,6,1800,900,Ravi,Debit Card
+ORD0016,2025-03-13,Headphones,Electronics,South,5,2500,1200,Kiran,Debit Card
+ORD0017,2025-07-05,Bag,Accessories,South,7,1800,900,Arjun,Debit Card
+ORD0018,2025-02-26,Mobile,Electronics,South,1,20000,14000,Arjun,Debit Card
+ORD0019,2025-07-17,Bag,Accessories,West,2,1800,900,Meena,Credit Card
+ORD0020,2025-12-15,Pen,Stationery,North,1,20,8,Kiran,Credit Card
+ORD0021,2025-08-11,Mobile,Electronics,South,5,20000,14000,Meena,UPI
+ORD0022,2025-04-02,Mouse,Accessories,North,9,800,350,Kiran,Cash
+ORD0023,2025-03-24,Headphones,Electronics,North,6,2500,1200,Ananya,Debit Card
+ORD0024,2025-07-05,Laptop,Electronics,East,2,55000,42000,Sneha,UPI
+ORD0025,2025-02-10,Keyboard,Accessories,North,10,1500,700,Meena,UPI
+ORD0026,2025-03-07,Pen,Stationery,West,3,20,8,Arjun,Credit Card
+ORD0027,2025-08-05,Pen,Stationery,South,10,20,8,Sneha,Credit Card
+ORD0028,2025-08-13,Table,Furniture,West,6,8000,5500,Priya,Cash
+ORD0029,2025-06-23,Keyboard,Accessories,North,2,1500,700,Sneha,Cash
+ORD0030,2025-12-29,Laptop,Electronics,North,2,55000,42000,Sneha,UPI
+ORD0031,2025-02-06,Laptop,Electronics,South,6,55000,42000,Kiran,Debit Card
+ORD0032,2025-03-09,Keyboard,Accessories,West,9,1500,700,Sneha,Debit Card
+ORD0033,2025-02-18,Table,Furniture,North,4,8000,5500,Ravi,Credit Card
+ORD0034,2025-08-28,Table,Furniture,North,7,8000,5500,Priya,UPI
+ORD0035,2025-02-25,Table,Furniture,South,6,8000,5500,Sneha,Cash
+ORD0036,2025-03-13,Pen,Stationery,West,8,20,8,Arjun,Credit Card
+ORD0037,2025-02-08,Notebook,Stationery,West,4,100,45,Priya,UPI
+ORD0038,2025-02-17,Pen,Stationery,South,1,20,8,Arjun,Debit Card
+ORD0039,2025-04-20,Notebook,Stationery,West,8,100,45,Rahul,Cash
+ORD0040,2025-07-19,Table,Furniture,East,1,8000,5500,Meena,Credit Card
+ORD0041,2025-12-05,Table,Furniture,West,9,8000,5500,Arjun,Cash
+ORD0042,2025-01-30,Mouse,Accessories,North,4,800,350,Ananya,UPI
+ORD0043,2025-09-02,Laptop,Electronics,South,10,55000,42000,Rahul,UPI
+ORD0044,2025-11-01,Headphones,Electronics,North,2,2500,1200,Sneha,Debit Card
+ORD0045,2025-05-07,Mobile,Electronics,North,10,20000,14000,Priya,Debit Card
+ORD0046,2025-09-25,Bag,Accessories,East,10,1800,900,Kiran,Cash
+ORD0047,2025-05-16,Chair,Furniture,West,4,5000,3200,Arjun,Credit Card
+ORD0048,2025-02-07,Notebook,Stationery,North,6,100,45,Meena,UPI
+ORD0049,2025-04-20,Mobile,Electronics,East,9,20000,14000,Arjun,Credit Card
+ORD0050,2025-07-09,Mobile,Electronics,East,4,20000,14000,Arjun,Debit Card
+ORD0051,2025-11-10,Pen,Stationery,North,5,20,8,Kiran,UPI
+ORD0052,2025-03-01,Headphones,Electronics,North,5,2500,1200,Arjun,Credit Card
+ORD0053,2025-04-18,Mouse,Accessories,East,10,800,350,Sneha,Credit Card
+ORD0054,2025-05-09,Pen,Stationery,North,8,20,8,Priya,Debit Card
+ORD0055,2025-01-02,Mouse,Accessories,East,1,800,350,Arjun,Credit Card
+ORD0056,2025-10-10,Headphones,Electronics,West,8,2500,1200,Rahul,UPI
+ORD0057,2025-10-07,Mobile,Electronics,North,3,20000,14000,Ananya,Cash
+ORD0058,2025-01-22,Table,Furniture,East,3,8000,5500,Ananya,UPI
+ORD0059,2025-12-16,Chair,Furniture,South,4,5000,3200,Priya,Credit Card
+ORD0060,2025-11-14,Pen,Stationery,South,7,20,8,Sneha,Cash
+ORD0061,2025-01-13,Headphones,Electronics,South,7,2500,1200,Ananya,Debit Card
+ORD0062,2025-03-23,Keyboard,Accessories,North,5,1500,700,Ravi,UPI
+ORD0063,2025-04-13,Notebook,Stationery,West,4,100,45,Ananya,Credit Card
+ORD0064,2025-01-13,Keyboard,Accessories,South,4,1500,700,Ravi,Credit Card
+ORD0065,2025-05-23,Mouse,Accessories,East,2,800,350,Ravi,Credit Card
+ORD0066,2025-05-14,Laptop,Electronics,South,2,55000,42000,Kiran,UPI
+ORD0067,2025-08-11,Mobile,Electronics,East,10,20000,14000,Ananya,Debit Card
+ORD0068,2025-03-01,Bag,Accessories,West,9,1800,900,Sneha,Credit Card
+ORD0069,2025-01-01,Laptop,Electronics,South,7,55000,42000,Ananya,Debit Card
+ORD0070,2025-11-16,Mobile,Electronics,East,6,20000,14000,Priya,Credit Card
+ORD0071,2025-12-08,Pen,Stationery,West,5,20,8,Ananya,Debit Card
+ORD0072,2025-03-07,Mouse,Accessories,South,9,800,350,Ravi,Debit Card
+ORD0073,2025-10-19,Headphones,Electronics,East,10,2500,1200,Ravi,UPI
+ORD0074,2025-04-18,Mouse,Accessories,West,5,800,350,Ananya,Debit Card
+ORD0075,2025-12-12,Notebook,Stationery,South,8,100,45,Meena,Cash
+ORD0076,2025-09-21,Mobile,Electronics,East,5,20000,14000,Priya,Cash
+ORD0077,2025-04-12,Mouse,Accessories,South,4,800,350,Rahul,UPI
+ORD0078,2025-11-09,Keyboard,Accessories,North,8,1500,700,Meena,Debit Card
+ORD0079,2025-12-23,Bag,Accessories,West,4,1800,900,Meena,Debit Card
+ORD0080,2025-12-02,Keyboard,Accessories,North,3,1500,700,Priya,Debit Card
+ORD0081,2025-12-23,Keyboard,Accessories,West,3,1500,700,Rahul,Cash
+ORD0082,2025-03-10,Mobile,Electronics,West,8,20000,14000,Ananya,Debit Card
+ORD0083,2025-08-07,Bag,Accessories,West,9,1800,900,Arjun,Debit Card
+ORD0084,2025-05-07,Notebook,Stationery,East,5,100,45,Meena,Cash
+ORD0085,2025-02-09,Mouse,Accessories,East,8,800,350,Sneha,Credit Card
+ORD0086,2025-10-04,Chair,Furniture,North,6,5000,3200,Arjun,Cash
+ORD0087,2025-12-22,Keyboard,Accessories,South,7,1500,700,Sneha,UPI
+ORD0088,2025-06-19,Table,Furniture,West,7,8000,5500,Ravi,UPI
+ORD0089,2025-07-19,Keyboard,Accessories,North,7,1500,700,Ravi,Debit Card
+ORD0090,2025-06-02,Laptop,Electronics,West,6,55000,42000,Ravi,Cash
+ORD0091,2025-05-20,Notebook,Stationery,West,4,100,45,Meena,UPI
+ORD0092,2025-12-09,Table,Furniture,West,6,8000,5500,Arjun,Debit Card
+ORD0093,2025-10-01,Headphones,Electronics,North,10,2500,1200,Ravi,UPI
+ORD0094,2025-03-11,Mobile,Electronics,West,7,20000,14000,Arjun,UPI
+ORD0095,2025-06-17,Mouse,Accessories,South,7,800,350,Meena,Credit Card
+ORD0096,2025-05-23,Chair,Furniture,West,7,5000,3200,Kiran,UPI
+ORD0097,2025-10-04,Notebook,Stationery,North,1,100,45,Ananya,Cash
+ORD0098,2025-01-16,Mobile,Electronics,South,1,20000,14000,Sneha,UPI
+ORD0099,2025-05-03,Bag,Accessories,South,3,1800,900,Meena,UPI
+ORD0100,2025-08-27,Bag,Accessories,East,4,1800,900,Ananya,Cash
+ORD0101,2025-02-28,Bag,Accessories,South,10,1800,900,Kiran,UPI
+ORD0102,2025-06-09,Bag,Accessories,West,1,1800,900,Ravi,Cash
+ORD0103,2025-12-20,Mobile,Electronics,South,10,20000,14000,Priya,Credit Card
+ORD0104,2025-10-17,Bag,Accessories,North,2,1800,900,Ananya,Debit Card
+ORD0105,2025-09-17,Chair,Furniture,East,2,5000,3200,Rahul,Debit Card
+ORD0106,2025-08-10,Notebook,Stationery,East,2,100,45,Meena,Cash
+ORD0107,2025-09-25,Table,Furniture,East,3,8000,5500,Meena,Debit Card
+ORD0108,2025-05-18,Table,Furniture,East,10,8000,5500,Sneha,UPI
+ORD0109,2025-05-05,Mouse,Accessories,West,8,800,350,Ravi,Credit Card
+ORD0110,2025-06-16,Laptop,Electronics,South,8,55000,42000,Meena,Cash
+ORD0111,2025-06-24,Chair,Furniture,East,5,5000,3200,Kiran,UPI
+ORD0112,2025-02-13,Pen,Stationery,South,4,20,8,Ravi,Debit Card
+ORD0113,2025-12-20,Pen,Stationery,West,4,20,8,Meena,Debit Card
+ORD0114,2025-05-31,Laptop,Electronics,South,2,55000,42000,Ravi,Cash
+ORD0115,2025-07-08,Mouse,Accessories,West,10,800,350,Ananya,Debit Card
+ORD0116,2025-06-30,Pen,Stationery,West,6,20,8,Kiran,Credit Card
+ORD0117,2025-03-03,Mouse,Accessories,South,4,800,350,Ananya,UPI
+ORD0118,2025-04-09,Pen,Stationery,South,3,20,8,Meena,Credit Card
+ORD0119,2025-11-02,Bag,Accessories,East,9,1800,900,Priya,Cash
+ORD0120,2025-07-04,Mouse,Accessories,South,4,800,350,Kiran,UPI
+ORD0121,2025-05-21,Pen,Stationery,North,3,20,8,Rahul,Credit Card
+ORD0122,2025-02-22,Headphones,Electronics,North,8,2500,1200,Kiran,Debit Card
+ORD0123,2025-06-24,Notebook,Stationery,South,8,100,45,Rahul,Credit Card
+ORD0124,2025-02-03,Notebook,Stationery,West,2,100,45,Meena,UPI
+ORD0125,2025-03-19,Bag,Accessories,South,1,1800,900,Kiran,UPI
+ORD0126,2025-10-13,Keyboard,Accessories,West,2,1500,700,Sneha,Debit Card
+ORD0127,2025-06-02,Notebook,Stationery,West,8,100,45,Kiran,UPI
+ORD0128,2025-04-17,Bag,Accessories,South,2,1800,900,Kiran,UPI
+ORD0129,2025-03-30,Headphones,Electronics,North,4,2500,1200,Arjun,UPI
+ORD0130,2025-12-19,Table,Furniture,West,8,8000,5500,Kiran,UPI
+ORD0131,2025-12-28,Keyboard,Accessories,East,5,1500,700,Meena,UPI
+ORD0132,2025-11-17,Keyboard,Accessories,South,5,1500,700,Ravi,UPI
+ORD0133,2025-11-28,Pen,Stationery,South,4,20,8,Kiran,Cash
+ORD0134,2025-03-26,Mobile,Electronics,East,1,20000,14000,Kiran,Debit Card
+ORD0135,2025-12-19,Mobile,Electronics,East,8,20000,14000,Ravi,Credit Card
+ORD0136,2025-09-10,Pen,Stationery,West,9,20,8,Priya,UPI
+ORD0137,2025-11-06,Table,Furniture,East,6,8000,5500,Rahul,UPI
+ORD0138,2025-10-28,Keyboard,Accessories,North,10,1500,700,Kiran,UPI
+ORD0139,2025-09-23,Headphones,Electronics,West,8,2500,1200,Kiran,Cash
+ORD0140,2025-11-22,Bag,Accessories,West,7,1800,900,Priya,Debit Card
+ORD0141,2025-06-20,Chair,Furniture,East,7,5000,3200,Priya,Cash
+ORD0142,2025-12-22,Chair,Furniture,West,7,5000,3200,Kiran,Debit Card
+ORD0143,2025-08-21,Pen,Stationery,North,1,20,8,Ananya,Credit Card
+ORD0144,2025-07-26,Chair,Furniture,North,2,5000,3200,Meena,Debit Card
+ORD0145,2025-09-23,Laptop,Electronics,East,4,55000,42000,Meena,Debit Card
+ORD0146,2025-05-17,Laptop,Electronics,South,4,55000,42000,Kiran,Debit Card
+ORD0147,2025-01-15,Notebook,Stationery,South,2,100,45,Arjun,Credit Card
+ORD0148,2025-10-10,Pen,Stationery,West,1,20,8,Priya,Cash
+ORD0149,2025-03-02,Mobile,Electronics,South,8,20000,14000,Meena,Credit Card
+ORD0150,2025-08-01,Pen,Stationery,West,5,20,8,Meena,Cash
+ORD0151,2025-03-16,Notebook,Stationery,West,9,100,45,Sneha,Cash
+ORD0152,2025-08-01,Mobile,Electronics,East,5,20000,14000,Kiran,UPI
+ORD0153,2025-10-28,Mouse,Accessories,West,5,800,350,Arjun,Debit Card
+ORD0154,2025-06-26,Pen,Stationery,East,8,20,8,Ravi,Debit Card
+ORD0155,2025-12-24,Chair,Furniture,South,4,5000,3200,Ravi,Cash
+ORD0156,2025-06-12,Table,Furniture,West,1,8000,5500,Ravi,Debit Card
+ORD0157,2025-01-19,Headphones,Electronics,South,8,2500,1200,Ananya,UPI
+ORD0158,2025-09-27,Notebook,Stationery,West,2,100,45,Rahul,Cash
+ORD0159,2025-02-08,Table,Furniture,West,3,8000,5500,Kiran,Credit Card
+ORD0160,2025-11-29,Bag,Accessories,North,7,1800,900,Ananya,Debit Card
+ORD0161,2025-10-05,Chair,Furniture,North,8,5000,3200,Priya,Cash
+ORD0162,2025-02-16,Mouse,Accessories,West,4,800,350,Priya,UPI
+ORD0163,2025-12-22,Notebook,Stationery,East,3,100,45,Rahul,UPI
+ORD0164,2025-05-31,Chair,Furniture,East,1,5000,3200,Ananya,Debit Card
+ORD0165,2025-09-29,Headphones,Electronics,West,4,2500,1200,Arjun,Cash
+ORD0166,2025-11-09,Headphones,Electronics,West,2,2500,1200,Sneha,Debit Card
+ORD0167,2025-04-29,Bag,Accessories,West,3,1800,900,Kiran,Debit Card
+ORD0168,2025-08-27,Mouse,Accessories,East,1,800,350,Arjun,UPI
+ORD0169,2025-10-28,Notebook,Stationery,East,6,100,45,Ravi,Credit Card
+ORD0170,2025-04-12,Notebook,Stationery,West,5,100,45,Meena,UPI
+ORD0171,2025-10-20,Keyboard,Accessories,East,7,1500,700,Kiran,Credit Card
+ORD0172,2025-05-21,Laptop,Electronics,North,7,55000,42000,Rahul,Debit Card
+ORD0173,2025-11-07,Mouse,Accessories,East,4,800,350,Sneha,Cash
+ORD0174,2025-12-14,Bag,Accessories,South,5,1800,900,Priya,UPI
+ORD0175,2025-01-18,Mouse,Accessories,East,8,800,350,Arjun,UPI
+ORD0176,2025-08-01,Mouse,Accessories,South,6,800,350,Sneha,Cash
+ORD0177,2025-09-29,Pen,Stationery,East,6,20,8,Arjun,Credit Card
+ORD0178,2025-06-23,Notebook,Stationery,North,5,100,45,Meena,UPI
+ORD0179,2025-12-13,Headphones,Electronics,West,4,2500,1200,Ananya,UPI
+ORD0180,2025-05-16,Table,Furniture,North,1,8000,5500,Meena,Credit Card
+ORD0181,2025-07-15,Mouse,Accessories,East,10,800,350,Priya,Cash
+ORD0182,2025-11-14,Notebook,Stationery,East,1,100,45,Sneha,UPI
+ORD0183,2025-11-29,Notebook,Stationery,West,5,100,45,Priya,Cash
+ORD0184,2025-06-05,Laptop,Electronics,West,1,55000,42000,Priya,UPI
+ORD0185,2025-03-11,Keyboard,Accessories,West,9,1500,700,Meena,Credit Card
+ORD0186,2025-10-28,Pen,Stationery,South,7,20,8,Ravi,UPI
+ORD0187,2025-07-28,Notebook,Stationery,East,10,100,45,Rahul,Credit Card
+ORD0188,2025-08-16,Keyboard,Accessories,South,8,1500,700,Ananya,UPI
+ORD0189,2025-11-27,Chair,Furniture,East,9,5000,3200,Rahul,Debit Card
+ORD0190,2025-03-04,Mouse,Accessories,West,4,800,350,Priya,Cash
+ORD0191,2025-01-26,Bag,Accessories,East,1,1800,900,Sneha,Cash
+ORD0192,2025-02-05,Bag,Accessories,South,4,1800,900,Sneha,Cash
+ORD0193,2025-11-02,Chair,Furniture,North,3,5000,3200,Kiran,Cash
+ORD0194,2025-05-09,Headphones,Electronics,South,9,2500,1200,Priya,UPI
+ORD0195,2025-07-03,Headphones,Electronics,South,1,2500,1200,Ananya,UPI
+ORD0196,2025-01-27,Headphones,Electronics,South,5,2500,1200,Ravi,UPI
+ORD0197,2025-08-18,Mobile,Electronics,East,8,20000,14000,Priya,Debit Card
+ORD0198,2025-11-11,Pen,Stationery,North,4,20,8,Kiran,Debit Card
+ORD0199,2025-09-03,Laptop,Electronics,West,1,55000,42000,Ravi,UPI
+ORD0200,2025-02-07,Notebook,Stationery,North,8,100,45,Ananya,Cash
+ORD0201,2025-05-21,Mobile,Electronics,East,3,20000,14000,Ravi,Credit Card
+ORD0202,2025-11-06,Notebook,Stationery,West,9,100,45,Priya,UPI
+ORD0203,2025-08-09,Pen,Stationery,West,4,20,8,Sneha,Debit Card
+ORD0204,2025-07-24,Chair,Furniture,West,8,5000,3200,Priya,Credit Card
+ORD0205,2025-12-07,Table,Furniture,East,6,8000,5500,Ananya,Cash
+ORD0206,2025-02-16,Notebook,Stationery,North,2,100,45,Priya,Debit Card
+ORD0207,2025-03-08,Mobile,Electronics,North,6,20000,14000,Ananya,UPI
+ORD0208,2025-12-07,Table,Furniture,West,6,8000,5500,Rahul,Credit Card
+ORD0209,2025-06-30,Bag,Accessories,North,5,1800,900,Sneha,Cash
+ORD0210,2025-02-25,Notebook,Stationery,East,4,100,45,Ananya,UPI
+ORD0211,2025-04-26,Mouse,Accessories,West,10,800,350,Rahul,Credit Card
+ORD0212,2025-05-20,Laptop,Electronics,East,3,55000,42000,Ananya,Credit Card
+ORD0213,2025-03-15,Laptop,Electronics,West,3,55000,42000,Priya,Cash
+ORD0214,2025-09-29,Laptop,Electronics,South,2,55000,42000,Ravi,Debit Card
+ORD0215,2025-03-22,Notebook,Stationery,East,6,100,45,Kiran,Credit Card
+ORD0216,2025-02-13,Bag,Accessories,North,10,1800,900,Arjun,Cash
+ORD0217,2025-12-12,Bag,Accessories,North,1,1800,900,Kiran,Debit Card
+ORD0218,2025-11-07,Table,Furniture,West,8,8000,5500,Ravi,Credit Card
+ORD0219,2025-02-28,Keyboard,Accessories,East,9,1500,700,Ravi,UPI
+ORD0220,2025-09-07,Mouse,Accessories,East,10,800,350,Rahul,Cash
+ORD0221,2025-01-29,Table,Furniture,North,10,8000,5500,Sneha,Credit Card
+ORD0222,2025-05-11,Keyboard,Accessories,East,3,1500,700,Ananya,UPI
+ORD0223,2025-08-09,Laptop,Electronics,South,8,55000,42000,Arjun,Debit Card
+ORD0224,2025-09-14,Pen,Stationery,East,4,20,8,Priya,Debit Card
+ORD0225,2025-01-10,Laptop,Electronics,West,7,55000,42000,Priya,Credit Card
+ORD0226,2025-10-21,Bag,Accessories,West,7,1800,900,Ravi,Credit Card
+ORD0227,2025-01-11,Mobile,Electronics,East,7,20000,14000,Arjun,Debit Card
+ORD0228,2025-08-12,Chair,Furniture,North,2,5000,3200,Sneha,Debit Card
+ORD0229,2025-09-26,Bag,Accessories,North,7,1800,900,Ravi,Credit Card
+ORD0230,2025-06-20,Chair,Furniture,South,4,5000,3200,Priya,UPI
+ORD0231,2025-04-10,Pen,Stationery,East,9,20,8,Ananya,Cash
+ORD0232,2025-03-16,Keyboard,Accessories,East,2,1500,700,Sneha,Cash
+ORD0233,2025-12-02,Bag,Accessories,North,3,1800,900,Arjun,Debit Card
+ORD0234,2025-10-24,Notebook,Stationery,West,10,100,45,Ananya,Credit Card
+ORD0235,2025-02-04,Headphones,Electronics,West,8,2500,1200,Meena,Credit Card
+ORD0236,2025-01-29,Mouse,Accessories,East,10,800,350,Priya,Credit Card
+ORD0237,2025-01-20,Notebook,Stationery,North,8,100,45,Ananya,Credit Card
+ORD0238,2025-11-11,Mobile,Electronics,West,2,20000,14000,Meena,UPI
+ORD0239,2025-11-30,Notebook,Stationery,South,10,100,45,Ananya,Debit Card
+ORD0240,2025-02-01,Pen,Stationery,West,3,20,8,Priya,Credit Card
+ORD0241,2025-11-27,Mobile,Electronics,South,9,20000,14000,Rahul,Cash
+ORD0242,2025-09-26,Notebook,Stationery,South,8,100,45,Ananya,Credit Card
+ORD0243,2025-07-29,Mouse,Accessories,East,7,800,350,Rahul,Credit Card
+ORD0244,2025-02-18,Mobile,Electronics,West,6,20000,14000,Kiran,Credit Card
+ORD0245,2025-06-20,Bag,Accessories,North,3,1800,900,Arjun,Credit Card
+ORD0246,2025-03-08,Mouse,Accessories,North,7,800,350,Kiran,Debit Card
+ORD0247,2025-12-10,Chair,Furniture,North,3,5000,3200,Ravi,Credit Card
+ORD0248,2025-06-08,Laptop,Electronics,South,6,55000,42000,Sneha,Credit Card
+ORD0249,2025-04-26,Notebook,Stationery,South,4,100,45,Arjun,UPI
+ORD0250,2025-09-17,Mouse,Accessories,North,2,800,350,Ananya,Cash
+ORD0251,2025-03-20,Bag,Accessories,South,7,1800,900,Arjun,Cash
+ORD0252,2025-07-30,Notebook,Stationery,East,1,100,45,Sneha,Debit Card
+ORD0253,2025-08-18,Bag,Accessories,South,5,1800,900,Sneha,Credit Card
+ORD0254,2025-07-08,Notebook,Stationery,West,4,100,45,Meena,Credit Card
+ORD0255,2025-09-28,Table,Furniture,West,9,8000,5500,Arjun,Cash
+ORD0256,2025-05-09,Bag,Accessories,North,3,1800,900,Meena,Credit Card
+ORD0257,2025-12-31,Pen,Stationery,North,2,20,8,Kiran,UPI
+ORD0258,2025-08-19,Headphones,Electronics,South,5,2500,1200,Ravi,UPI
+ORD0259,2025-06-28,Keyboard,Accessories,North,8,1500,700,Ravi,UPI
+ORD0260,2025-07-11,Table,Furniture,South,9,8000,5500,Ravi,UPI
+ORD0261,2025-01-15,Chair,Furniture,East,4,5000,3200,Priya,Credit Card
+ORD0262,2025-01-20,Headphones,Electronics,East,3,2500,1200,Meena,Cash
+ORD0263,2025-11-12,Notebook,Stationery,North,8,100,45,Priya,UPI
+ORD0264,2025-03-18,Mouse,Accessories,West,4,800,350,Priya,Credit Card
+ORD0265,2025-03-04,Keyboard,Accessories,North,5,1500,700,Sneha,Debit Card
+ORD0266,2025-02-02,Bag,Accessories,North,8,1800,900,Meena,UPI
+ORD0267,2025-05-04,Pen,Stationery,South,10,20,8,Kiran,Debit Card
+ORD0268,2025-06-30,Laptop,Electronics,South,10,55000,42000,Ravi,Cash
+ORD0269,2025-07-04,Mobile,Electronics,North,9,20000,14000,Rahul,Debit Card
+ORD0270,2025-11-22,Notebook,Stationery,West,1,100,45,Ananya,Credit Card
+ORD0271,2025-02-04,Laptop,Electronics,East,6,55000,42000,Sneha,UPI
+ORD0272,2025-03-10,Bag,Accessories,North,6,1800,900,Ananya,Credit Card
+ORD0273,2025-12-23,Headphones,Electronics,West,8,2500,1200,Arjun,Cash
+ORD0274,2025-01-19,Mobile,Electronics,East,8,20000,14000,Sneha,UPI
+ORD0275,2025-06-11,Keyboard,Accessories,East,1,1500,700,Ravi,Debit Card
+ORD0276,2025-11-28,Mouse,Accessories,South,1,800,350,Kiran,Credit Card
+ORD0277,2025-05-20,Laptop,Electronics,North,6,55000,42000,Ananya,Debit Card
+ORD0278,2025-07-17,Table,Furniture,East,8,8000,5500,Arjun,Debit Card
+ORD0279,2025-09-23,Notebook,Stationery,East,6,100,45,Priya,Debit Card
+ORD0280,2025-11-05,Mobile,Electronics,South,7,20000,14000,Kiran,Credit Card
+ORD0281,2025-06-17,Mobile,Electronics,East,2,20000,14000,Kiran,Debit Card
+ORD0282,2025-03-27,Bag,Accessories,West,7,1800,900,Ananya,Debit Card
+ORD0283,2025-11-11,Laptop,Electronics,West,6,55000,42000,Kiran,UPI
+ORD0284,2025-07-06,Mobile,Electronics,South,7,20000,14000,Rahul,Cash
+ORD0285,2025-01-18,Bag,Accessories,South,8,1800,900,Priya,Cash
+ORD0286,2025-07-16,Chair,Furniture,North,6,5000,3200,Arjun,Debit Card
+ORD0287,2025-08-16,Chair,Furniture,North,6,5000,3200,Arjun,Credit Card
+ORD0288,2025-11-29,Table,Furniture,East,6,8000,5500,Sneha,UPI
+ORD0289,2025-09-13,Laptop,Electronics,West,3,55000,42000,Priya,Credit Card
+ORD0290,2025-04-20,Mouse,Accessories,East,8,800,350,Meena,Cash
+ORD0291,2025-02-07,Mobile,Electronics,West,3,20000,14000,Arjun,Debit Card
+ORD0292,2025-12-08,Mobile,Electronics,East,6,20000,14000,Priya,Credit Card
+ORD0293,2025-12-31,Mouse,Accessories,South,3,800,350,Ananya,Cash
+ORD0294,2025-03-13,Mobile,Electronics,South,4,20000,14000,Meena,UPI
+ORD0295,2025-10-21,Chair,Furniture,East,9,5000,3200,Meena,Cash
+ORD0296,2025-02-03,Bag,Accessories,East,2,1800,900,Ravi,Debit Card
+ORD0297,2025-07-29,Pen,Stationery,North,7,20,8,Arjun,Credit Card
+ORD0298,2025-08-27,Mobile,Electronics,East,8,20000,14000,Arjun,Cash
+ORD0299,2025-09-15,Headphones,Electronics,North,7,2500,1200,Priya,Cash
+ORD0300,2025-03-24,Mouse,Accessories,East,3,800,350,Sneha,Credit Card
+ORD0301,2025-02-10,Pen,Stationery,East,5,20,8,Sneha,Credit Card
+ORD0302,2025-11-11,Headphones,Electronics,North,5,2500,1200,Arjun,Cash
+ORD0303,2025-11-06,Headphones,Electronics,East,10,2500,1200,Rahul,UPI
+ORD0304,2025-11-25,Mobile,Electronics,East,1,20000,14000,Sneha,Debit Card
+ORD0305,2025-09-12,Bag,Accessories,East,1,1800,900,Kiran,Debit Card
+ORD0306,2025-06-02,Keyboard,Accessories,West,7,1500,700,Priya,UPI
+ORD0307,2025-08-01,Headphones,Electronics,West,8,2500,1200,Meena,Cash
+ORD0308,2025-03-15,Chair,Furniture,East,10,5000,3200,Ananya,Credit Card
+ORD0309,2025-07-09,Table,Furniture,North,3,8000,5500,Ananya,Cash
+ORD0310,2025-05-17,Notebook,Stationery,West,2,100,45,Sneha,Cash
+ORD0311,2025-05-29,Mobile,Electronics,West,1,20000,14000,Ravi,Cash
+ORD0312,2025-10-23,Headphones,Electronics,East,6,2500,1200,Sneha,Cash
+ORD0313,2025-08-28,Notebook,Stationery,West,9,100,45,Kiran,Debit Card
+ORD0314,2025-07-21,Laptop,Electronics,West,2,55000,42000,Sneha,Cash
+ORD0315,2025-01-25,Bag,Accessories,North,6,1800,900,Kiran,Debit Card
+ORD0316,2025-05-27,Bag,Accessories,North,8,1800,900,Priya,Debit Card
+ORD0317,2025-07-07,Headphones,Electronics,West,5,2500,1200,Ananya,UPI
+ORD0318,2025-10-19,Table,Furniture,South,1,8000,5500,Ananya,Credit Card
+ORD0319,2025-09-16,Mobile,Electronics,West,7,20000,14000,Kiran,UPI
+ORD0320,2025-07-21,Headphones,Electronics,East,2,2500,1200,Ananya,Credit Card
+ORD0321,2025-11-05,Headphones,Electronics,West,4,2500,1200,Rahul,UPI
+ORD0322,2025-06-20,Laptop,Electronics,West,3,55000,42000,Meena,Cash
+ORD0323,2025-03-13,Bag,Accessories,East,9,1800,900,Ananya,Cash
+ORD0324,2025-06-03,Table,Furniture,East,10,8000,5500,Meena,Credit Card
+ORD0325,2025-07-08,Notebook,Stationery,East,1,100,45,Priya,Debit Card
+ORD0326,2025-12-19,Bag,Accessories,North,5,1800,900,Meena,Credit Card
+ORD0327,2025-04-27,Bag,Accessories,North,10,1800,900,Meena,Cash
+ORD0328,2025-07-14,Pen,Stationery,South,10,20,8,Sneha,UPI
+ORD0329,2025-04-08,Bag,Accessories,North,2,1800,900,Meena,Credit Card
+ORD0330,2025-07-31,Table,Furniture,South,3,8000,5500,Ravi,Debit Card
+ORD0331,2025-09-23,Laptop,Electronics,South,3,55000,42000,Ananya,Debit Card
+ORD0332,2025-06-10,Pen,Stationery,South,7,20,8,Meena,Credit Card
+ORD0333,2025-12-13,Pen,Stationery,East,6,20,8,Meena,Cash
+ORD0334,2025-10-13,Keyboard,Accessories,East,5,1500,700,Sneha,Credit Card
+ORD0335,2025-12-20,Mouse,Accessories,West,4,800,350,Ananya,Debit Card
+ORD0336,2025-05-21,Chair,Furniture,East,9,5000,3200,Priya,Debit Card
+ORD0337,2025-03-16,Table,Furniture,East,6,8000,5500,Rahul,Credit Card
+ORD0338,2025-08-15,Mobile,Electronics,East,6,20000,14000,Meena,Cash
+ORD0339,2025-05-19,Keyboard,Accessories,East,9,1500,700,Arjun,UPI
+ORD0340,2025-05-03,Bag,Accessories,South,10,1800,900,Rahul,Cash
+ORD0341,2025-02-21,Keyboard,Accessories,West,1,1500,700,Ananya,Debit Card
+ORD0342,2025-01-03,Mobile,Electronics,South,3,20000,14000,Ravi,Debit Card
+ORD0343,2025-05-28,Notebook,Stationery,East,4,100,45,Kiran,UPI
+ORD0344,2025-04-29,Mobile,Electronics,North,10,20000,14000,Arjun,Debit Card
+ORD0345,2025-07-23,Headphones,Electronics,West,1,2500,1200,Arjun,Credit Card
+ORD0346,2025-06-02,Laptop,Electronics,North,1,55000,42000,Ananya,Credit Card
+ORD0347,2025-09-26,Notebook,Stationery,West,9,100,45,Arjun,Debit Card
+ORD0348,2025-02-27,Mouse,Accessories,East,4,800,350,Arjun,Debit Card
+ORD0349,2025-01-08,Mouse,Accessories,East,3,800,350,Kiran,Cash
+ORD0350,2025-11-24,Headphones,Electronics,West,10,2500,1200,Ravi,Credit Card
+ORD0351,2025-12-09,Mobile,Electronics,North,7,20000,14000,Arjun,Cash
+ORD0352,2025-05-08,Notebook,Stationery,North,6,100,45,Kiran,Debit Card
+ORD0353,2025-05-17,Keyboard,Accessories,East,8,1500,700,Kiran,UPI
+ORD0354,2025-12-21,Mouse,Accessories,South,6,800,350,Rahul,UPI
+ORD0355,2025-03-23,Notebook,Stationery,West,5,100,45,Kiran,UPI
+ORD0356,2025-11-11,Mouse,Accessories,South,6,800,350,Sneha,Cash
+ORD0357,2025-08-21,Notebook,Stationery,East,3,100,45,Ravi,Debit Card
+ORD0358,2025-05-07,Pen,Stationery,North,4,20,8,Meena,Credit Card
+ORD0359,2025-02-27,Mobile,Electronics,North,10,20000,14000,Sneha,Cash
+ORD0360,2025-09-24,Headphones,Electronics,West,6,2500,1200,Priya,Cash
+ORD0361,2025-02-16,Bag,Accessories,West,8,1800,900,Rahul,Debit Card
+ORD0362,2025-08-01,Headphones,Electronics,West,9,2500,1200,Rahul,Debit Card
+ORD0363,2025-07-22,Mouse,Accessories,East,1,800,350,Rahul,Cash
+ORD0364,2025-01-24,Bag,Accessories,West,2,1800,900,Ananya,UPI
+ORD0365,2025-02-05,Pen,Stationery,West,1,20,8,Rahul,Credit Card
+ORD0366,2025-03-11,Table,Furniture,West,3,8000,5500,Ananya,Debit Card
+ORD0367,2025-07-12,Notebook,Stationery,North,7,100,45,Arjun,Credit Card
+ORD0368,2025-10-03,Mobile,Electronics,West,3,20000,14000,Arjun,Cash
+ORD0369,2025-06-02,Laptop,Electronics,West,1,55000,42000,Ravi,Debit Card
+ORD0370,2025-08-24,Keyboard,Accessories,East,4,1500,700,Arjun,Credit Card
+ORD0371,2025-01-17,Keyboard,Accessories,West,2,1500,700,Rahul,Cash
+ORD0372,2025-02-21,Keyboard,Accessories,North,2,1500,700,Meena,UPI
+ORD0373,2025-07-25,Keyboard,Accessories,West,1,1500,700,Sneha,Cash
+ORD0374,2025-09-15,Laptop,Electronics,East,3,55000,42000,Sneha,Credit Card
+ORD0375,2025-12-11,Bag,Accessories,East,10,1800,900,Sneha,Credit Card
+ORD0376,2025-04-24,Headphones,Electronics,West,9,2500,1200,Kiran,Credit Card
+ORD0377,2025-10-30,Laptop,Electronics,South,9,55000,42000,Ravi,Debit Card
+ORD0378,2025-11-26,Laptop,Electronics,West,6,55000,42000,Ananya,Debit Card
+ORD0379,2025-06-03,Table,Furniture,West,3,8000,5500,Arjun,Debit Card
+ORD0380,2025-06-03,Keyboard,Accessories,South,4,1500,700,Meena,UPI
+ORD0381,2025-08-02,Pen,Stationery,South,7,20,8,Ravi,Cash
+ORD0382,2025-06-19,Mouse,Accessories,North,4,800,350,Meena,Credit Card
+ORD0383,2025-04-08,Mobile,Electronics,North,9,20000,14000,Kiran,Debit Card
+ORD0384,2025-01-21,Bag,Accessories,North,10,1800,900,Sneha,Cash
+ORD0385,2025-06-20,Notebook,Stationery,East,4,100,45,Rahul,Cash
+ORD0386,2025-09-03,Keyboard,Accessories,South,2,1500,700,Sneha,Debit Card
+ORD0387,2025-06-14,Keyboard,Accessories,East,9,1500,700,Ravi,Debit Card
+ORD0388,2025-06-07,Pen,Stationery,East,6,20,8,Ananya,Debit Card
+ORD0389,2025-08-29,Notebook,Stationery,East,2,100,45,Sneha,Credit Card
+ORD0390,2025-01-24,Chair,Furniture,South,7,5000,3200,Arjun,UPI
+ORD0391,2025-10-27,Mouse,Accessories,West,9,800,350,Kiran,Cash
+ORD0392,2025-04-28,Keyboard,Accessories,West,6,1500,700,Sneha,Debit Card
+ORD0393,2025-05-12,Pen,Stationery,West,6,20,8,Meena,Debit Card
+ORD0394,2025-03-28,Headphones,Electronics,South,6,2500,1200,Meena,Cash
+ORD0395,2025-09-26,Pen,Stationery,North,1,20,8,Priya,UPI
+ORD0396,2025-03-12,Laptop,Electronics,South,7,55000,42000,Priya,Cash
+ORD0397,2025-09-16,Laptop,Electronics,West,4,55000,42000,Ananya,UPI
+ORD0398,2025-09-05,Bag,Accessories,West,10,1800,900,Rahul,UPI
+ORD0399,2025-07-30,Pen,Stationery,North,9,20,8,Rahul,Credit Card
+ORD0400,2025-01-09,Pen,Stationery,West,5,20,8,Arjun,UPI
+ORD0401,2025-03-18,Mobile,Electronics,South,9,20000,14000,Sneha,Credit Card
+ORD0402,2025-07-23,Chair,Furniture,North,5,5000,3200,Ananya,Debit Card
+ORD0403,2025-05-05,Notebook,Stationery,South,10,100,45,Kiran,UPI
+ORD0404,2025-07-27,Laptop,Electronics,West,2,55000,42000,Ravi,Debit Card
+ORD0405,2025-12-26,Laptop,Electronics,South,1,55000,42000,Priya,Debit Card
+ORD0406,2025-10-17,Table,Furniture,North,6,8000,5500,Rahul,Cash
+ORD0407,2025-09-01,Keyboard,Accessories,East,10,1500,700,Rahul,UPI
+ORD0408,2025-10-16,Mouse,Accessories,North,9,800,350,Arjun,Credit Card
+ORD0409,2025-10-28,Laptop,Electronics,South,4,55000,42000,Ravi,UPI
+ORD0410,2025-10-16,Mouse,Accessories,South,3,800,350,Ravi,Credit Card
+ORD0411,2025-12-19,Table,Furniture,North,3,8000,5500,Ananya,UPI
+ORD0412,2025-04-29,Mobile,Electronics,North,7,20000,14000,Ananya,Debit Card
+ORD0413,2025-11-21,Chair,Furniture,East,1,5000,3200,Meena,Debit Card
+ORD0414,2025-10-11,Keyboard,Accessories,West,6,1500,700,Ravi,Cash
+ORD0415,2025-02-13,Bag,Accessories,East,7,1800,900,Sneha,UPI
+ORD0416,2025-03-20,Mobile,Electronics,West,5,20000,14000,Arjun,Debit Card
+ORD0417,2025-02-24,Chair,Furniture,North,6,5000,3200,Rahul,Credit Card
+ORD0418,2025-05-19,Notebook,Stationery,North,6,100,45,Arjun,UPI
+ORD0419,2025-08-18,Headphones,Electronics,West,7,2500,1200,Priya,UPI
+ORD0420,2025-10-11,Mobile,Electronics,North,6,20000,14000,Ananya,Debit Card
+ORD0421,2025-07-31,Laptop,Electronics,West,5,55000,42000,Priya,Cash
+ORD0422,2025-03-28,Bag,Accessories,West,9,1800,900,Arjun,Cash
+ORD0423,2025-05-18,Mouse,Accessories,West,5,800,350,Arjun,UPI
+ORD0424,2025-05-22,Headphones,Electronics,West,7,2500,1200,Kiran,Debit Card
+ORD0425,2025-05-09,Mobile,Electronics,South,6,20000,14000,Meena,Cash
+ORD0426,2025-03-11,Notebook,Stationery,East,2,100,45,Rahul,Debit Card
+ORD0427,2025-07-14,Chair,Furniture,East,10,5000,3200,Meena,Credit Card
+ORD0428,2025-03-11,Table,Furniture,East,10,8000,5500,Ananya,Cash
+ORD0429,2025-04-01,Notebook,Stationery,West,6,100,45,Ananya,Credit Card
+ORD0430,2025-05-05,Notebook,Stationery,East,10,100,45,Ravi,Credit Card
+ORD0431,2025-02-28,Table,Furniture,South,6,8000,5500,Arjun,UPI
+ORD0432,2025-08-13,Notebook,Stationery,East,4,100,45,Priya,Debit Card
+ORD0433,2025-11-21,Notebook,Stationery,East,3,100,45,Sneha,Credit Card
+ORD0434,2025-07-13,Headphones,Electronics,North,7,2500,1200,Meena,Debit Card
+ORD0435,2025-10-01,Bag,Accessories,West,7,1800,900,Rahul,Credit Card
+ORD0436,2025-11-23,Pen,Stationery,North,10,20,8,Priya,Cash
+ORD0437,2025-11-28,Chair,Furniture,North,3,5000,3200,Ravi,Credit Card
+ORD0438,2025-01-06,Table,Furniture,North,2,8000,5500,Kiran,Cash
+ORD0439,2025-10-13,Pen,Stationery,South,9,20,8,Meena,Credit Card
+ORD0440,2025-12-14,Table,Furniture,South,8,8000,5500,Ananya,UPI
+ORD0441,2025-06-01,Notebook,Stationery,West,2,100,45,Priya,UPI
+ORD0442,2025-06-09,Headphones,Electronics,East,6,2500,1200,Meena,Cash
+ORD0443,2025-06-28,Pen,Stationery,West,8,20,8,Priya,Debit Card
+ORD0444,2025-02-04,Notebook,Stationery,East,6,100,45,Rahul,UPI
+ORD0445,2025-11-28,Laptop,Electronics,North,6,55000,42000,Arjun,Cash
+ORD0446,2025-10-10,Pen,Stationery,South,3,20,8,Ananya,Debit Card
+ORD0447,2025-07-27,Notebook,Stationery,South,4,100,45,Arjun,Debit Card
+ORD0448,2025-11-11,Table,Furniture,South,1,8000,5500,Meena,Debit Card
+ORD0449,2025-12-27,Table,Furniture,South,1,8000,5500,Sneha,Credit Card
+ORD0450,2025-02-22,Mobile,Electronics,South,10,20000,14000,Ananya,Credit Card
+ORD0451,2025-02-28,Keyboard,Accessories,East,8,1500,700,Meena,Credit Card
+ORD0452,2025-11-09,Bag,Accessories,West,7,1800,900,Priya,Credit Card
+ORD0453,2025-11-13,Chair,Furniture,South,8,5000,3200,Kiran,UPI
+ORD0454,2025-03-02,Headphones,Electronics,South,6,2500,1200,Kiran,UPI
+ORD0455,2025-12-22,Headphones,Electronics,South,6,2500,1200,Ravi,Debit Card
+ORD0456,2025-10-22,Bag,Accessories,West,3,1800,900,Ravi,Cash
+ORD0457,2025-12-22,Notebook,Stationery,South,9,100,45,Arjun,Debit Card
+ORD0458,2025-04-06,Mouse,Accessories,East,3,800,350,Meena,UPI
+ORD0459,2025-09-06,Chair,Furniture,South,1,5000,3200,Sneha,Debit Card
+ORD0460,2025-12-01,Pen,Stationery,West,9,20,8,Ravi,Debit Card
+ORD0461,2025-09-08,Table,Furniture,South,8,8000,5500,Priya,UPI
+ORD0462,2025-01-17,Keyboard,Accessories,East,5,1500,700,Sneha,Credit Card
+ORD0463,2025-10-17,Headphones,Electronics,West,8,2500,1200,Priya,UPI
+ORD0464,2025-07-07,Mouse,Accessories,North,9,800,350,Meena,Cash
+ORD0465,2025-12-01,Table,Furniture,South,2,8000,5500,Kiran,UPI
+ORD0466,2025-06-28,Notebook,Stationery,North,5,100,45,Meena,UPI
+ORD0467,2025-10-29,Keyboard,Accessories,East,4,1500,700,Ravi,Cash
+ORD0468,2025-04-16,Bag,Accessories,South,3,1800,900,Rahul,Credit Card
+ORD0469,2025-11-02,Pen,Stationery,South,5,20,8,Ananya,Credit Card
+ORD0470,2025-05-17,Mouse,Accessories,North,10,800,350,Arjun,Debit Card
+ORD0471,2025-12-02,Laptop,Electronics,South,5,55000,42000,Arjun,Cash
+ORD0472,2025-05-07,Headphones,Electronics,West,6,2500,1200,Meena,Cash
+ORD0473,2025-11-18,Bag,Accessories,West,5,1800,900,Ravi,Debit Card
+ORD0474,2025-07-26,Mobile,Electronics,East,2,20000,14000,Ananya,Debit Card
+ORD0475,2025-10-25,Notebook,Stationery,North,6,100,45,Priya,Debit Card
+ORD0476,2025-10-01,Chair,Furniture,West,2,5000,3200,Sneha,Debit Card
+ORD0477,2025-05-18,Keyboard,Accessories,East,8,1500,700,Kiran,Credit Card
+ORD0478,2025-03-08,Pen,Stationery,West,10,20,8,Ananya,UPI
+ORD0479,2025-11-17,Laptop,Electronics,West,2,55000,42000,Rahul,UPI
+ORD0480,2025-08-22,Headphones,Electronics,North,8,2500,1200,Ravi,Cash
+ORD0481,2025-03-23,Headphones,Electronics,East,5,2500,1200,Priya,Credit Card
+ORD0482,2025-07-10,Mouse,Accessories,South,2,800,350,Rahul,Debit Card
+ORD0483,2025-08-08,Mouse,Accessories,North,4,800,350,Priya,UPI
+ORD0484,2025-02-09,Keyboard,Accessories,South,8,1500,700,Sneha,Debit Card
+ORD0485,2025-12-23,Laptop,Electronics,East,1,55000,42000,Priya,Debit Card
+ORD0486,2025-02-06,Headphones,Electronics,South,8,2500,1200,Ravi,UPI
+ORD0487,2025-06-10,Mobile,Electronics,East,2,20000,14000,Kiran,Cash
+ORD0488,2025-11-25,Table,Furniture,South,3,8000,5500,Priya,UPI
+ORD0489,2025-08-14,Bag,Accessories,East,3,1800,900,Sneha,Cash
+ORD0490,2025-12-18,Table,Furniture,West,10,8000,5500,Sneha,UPI
+ORD0491,2025-03-05,Mobile,Electronics,West,3,20000,14000,Ananya,Debit Card
+ORD0492,2025-05-07,Chair,Furniture,East,3,5000,3200,Priya,Cash
+ORD0493,2025-11-04,Pen,Stationery,East,10,20,8,Rahul,Credit Card
+ORD0494,2025-11-07,Keyboard,Accessories,South,9,1500,700,Ravi,Credit Card
+ORD0495,2025-09-11,Laptop,Electronics,West,4,55000,42000,Priya,Cash
+ORD0496,2025-02-06,Notebook,Stationery,North,10,100,45,Ananya,Credit Card
+ORD0497,2025-10-19,Headphones,Electronics,West,7,2500,1200,Ananya,Cash
+ORD0498,2025-01-09,Notebook,Stationery,North,2,100,45,Rahul,Credit Card
+ORD0499,2025-01-31,Keyboard,Accessories,West,1,1500,700,Kiran,Debit Card
+ORD0500,2025-02-12,Table,Furniture,South,7,8000,5500,Kiran,UPI
