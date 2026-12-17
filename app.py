@@ -39,6 +39,18 @@ selected_category = st.sidebar.selectbox("Select Category", categories)
 
 products = ["All"] + sorted(df["Product"].unique().tolist())
 selected_product = st.sidebar.selectbox("Select Product", products)
+# Date range filter
+st.sidebar.subheader("Filter by Date")
+
+start_date = st.sidebar.date_input(
+    "Start Date",
+    df["Order_Date"].min().date()
+)
+
+end_date = st.sidebar.date_input(
+    "End Date",
+    df["Order_Date"].max().date()
+)
 
 # Apply filters
 filtered_df = df.copy()
@@ -56,6 +68,17 @@ if selected_category != "All":
 if selected_product != "All":
     filtered_df = filtered_df[
         filtered_df["Product"] == selected_product
+    ]
+    
+    # Apply date filter
+if start_date > end_date:
+    st.sidebar.error("Start date cannot be after end date.")
+    filtered_df = filtered_df.iloc[0:0]
+else:
+    filtered_df = filtered_df[
+        (filtered_df["Order_Date"].dt.date >= start_date)
+        &
+        (filtered_df["Order_Date"].dt.date <= end_date)
     ]
 
 # -------------------------------
@@ -212,3 +235,12 @@ st.subheader("Filtered Sales Records")
 st.dataframe(filtered_df, use_container_width=True)
 
 st.write("Number of filtered records:", len(filtered_df))
+# Download filtered sales data
+csv = filtered_df.to_csv(index=False).encode("utf-8")
+
+st.download_button(
+    label="Download Sales Report",
+    data=csv,
+    file_name="sales_report.csv",
+    mime="text/csv"
+)
