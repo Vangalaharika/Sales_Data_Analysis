@@ -61,4 +61,4 @@ python -m streamlit run app.py
 The project uses 500 sample retail sales records generated using Python.
 
 ## Author
-Add your name here.
+Harika.
